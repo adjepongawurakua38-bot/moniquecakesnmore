@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONIQUECAKESNMORE | Where Every Treat Tells A Story</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="IMG_0370.jpeg" alt="Moniquecakesnmore Logo" class="logo-img" />
+      <div>
+        <h1>MONIQUECAKESNMORE</h1>
+        <p class="slogan">Where Every Treat Tells A Story</p>
+      </div>
+    </div>
+
+    <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+
+    <nav id="nav-links" class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#menu">Our Menu</a>
+      <a href="contact.html">Contact</a>
+      <button id="theme-toggle" type="button" class="theme-btn">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h2>Welcome to Moniquecakesnmore!</h2>
+      <p class="subtitle">Where Every Treat Tells A Story</p>
+      <p class="sub-tag">Your favourite destination for delicious cakes, pastries, and delightful treats. Making Every Bite Special!</p>
+      <a href="contact.html" class="cta-btn">Order a Treat</a>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About Us</h2>
+      <p>Every celebration deserves a centerpiece that tastes as good as it looks. We bake custom cakes, cupcakes, and pastry boxes fresh to order with quality ingredients and a personal touch.</p>
+    </section>
+
+    <section id="menu" class="container">
+      <div class="toolbar">
+        <h2>Our Menu</h2>
+        <div class="filters" role="group" aria-label="Filter menu items">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="cakes">Cakes</button>
+          <button type="button" class="filter-btn" data-filter="cupcakes">Cupcakes</button>
+          <button type="button" class="filter-btn" data-filter="boxes">Treat Boxes</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-category="cakes">
+          <img src="https://placehold.co/600x360/fbcfe8/831843?text=Celebration+Cake" alt="Custom pink and white layered celebration cake" />
+          <h3>Custom Celebration Cake</h3>
+          <p>Layered sponge cakes tailored to your theme, flavor, and event.</p>
+        </article>
+        <article class="card" data-category="cupcakes">
+          <img src="https://placehold.co/600x360/fce7f3/9d174d?text=Specialty+Cupcakes" alt="Assorted frosted cupcakes topped with buttercream" />
+          <h3>Specialty Cupcakes</h3>
+          <p>Box of 6 or 12 moist cupcakes with signature buttercream swirls.</p>
+        </article>
+        <article class="card" data-category="boxes">
+          <img src="https://placehold.co/600x360/fdf2f8/be185d?text=Treat+Box" alt="Gift box filled with pastries and sweet treats" />
+          <h3>Signature Treat Box</h3>
+          <p>A curated mix of brownies, cookies, and mini pastries for gifting.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 MONIQUECAKESNMORE &mdash; Where Every Treat Tells A Story</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
